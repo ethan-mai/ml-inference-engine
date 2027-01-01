@@ -1,0 +1,53 @@
+{
+  "stack.0.weight": {
+    "shape": [
+      512,
+      784
+    ],
+    "dtype": "float32",
+    "byte_offset": 0,
+    "num_bytes": 1605632
+  },
+  "stack.0.bias": {
+    "shape": [
+      512
+    ],
+    "dtype": "float32",
+    "byte_offset": 1605632,
+    "num_bytes": 2048
+  },
+  "stack.2.weight": {
+    "shape": [
+      128,
+      512
+    ],
+    "dtype": "float32",
+    "byte_offset": 1607680,
+    "num_bytes": 262144
+  },
+  "stack.2.bias": {
+    "shape": [
+      128
+    ],
+    "dtype": "float32",
+    "byte_offset": 1869824,
+    "num_bytes": 512
+  },
+  "stack.4.weight": {
+    "shape": [
+      10,
+      128
+    ],
+    "dtype": "float32",
+    "byte_offset": 1870336,
+    "num_bytes": 5120
+  },
+  "stack.4.bias": {
+    "shape": [
+      10
+    ],
+    "dtype": "float32",
+    "byte_offset": 1875456,
+    "num_bytes": 40
+  }
+}
