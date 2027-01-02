@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "inputs": [
+    "x"
+  ],
+  "outputs": [
+    "stack_4"
+  ],
+  "tensors": {
+    "x": {
+      "shape": [
+        -1,
+        1,
+        28,
+        28
+      ],
+      "dtype": "float32"
+    },
+    "flatten": {
+      "shape": [
+        -1,
+        784
+      ],
+      "dtype": "float32"
+    },
+    "stack_0": {
+      "shape": [
+        -1,
+        512
+      ],
+      "dtype": "float32"
+    },
+    "stack_1": {
+      "shape": [
+        -1,
+        512
+      ],
+      "dtype": "float32"
+    },
+    "stack_2": {
+      "shape": [
+        -1,
+        128
+      ],
+      "dtype": "float32"
+    },
+    "stack_3": {
+      "shape": [
+        -1,
+        128
+      ],
+      "dtype": "float32"
+    },
+    "stack_4": {
+      "shape": [
+        -1,
+        10
+      ],
+      "dtype": "float32"
+    }
+  },
+  "nodes": [
+    {
+      "name": "flatten",
+      "op": "Flatten",
+      "inputs": [
+        "x"
+      ],
+      "outputs": [
+        "flatten"
+      ],
+      "weights": {},
+      "attributes": {
+        "start_dim": 1,
+        "end_dim": -1
+      }
+    },
+    {
+      "name": "stack_0",
+      "op": "Linear",
+      "inputs": [
+        "flatten"
+      ],
+      "outputs": [
+        "stack_0"
+      ],
+      "weights": {
+        "weight": "stack.0.weight",
+        "bias": "stack.0.bias"
+      },
+      "attributes": {}
+    },
+    {
+      "name": "stack_1",
+      "op": "ReLU",
+      "inputs": [
+        "stack_0"
+      ],
+      "outputs": [
+        "stack_1"
+      ],
+      "weights": {},
+      "attributes": {}
+    },
+    {
+      "name": "stack_2",
+      "op": "Linear",
+      "inputs": [
+        "stack_1"
+      ],
+      "outputs": [
+        "stack_2"
+      ],
+      "weights": {
+        "weight": "stack.2.weight",
+        "bias": "stack.2.bias"
+      },
+      "attributes": {}
+    },
+    {
+      "name": "stack_3",
+      "op": "ReLU",
+      "inputs": [
+        "stack_2"
+      ],
+      "outputs": [
+        "stack_3"
+      ],
+      "weights": {},
+      "attributes": {}
+    },
+    {
+      "name": "stack_4",
+      "op": "Linear",
+      "inputs": [
+        "stack_3"
+      ],
+      "outputs": [
+        "stack_4"
+      ],
+      "weights": {
+        "weight": "stack.4.weight",
+        "bias": "stack.4.bias"
+      },
+      "attributes": {}
+    }
+  ]
+}
